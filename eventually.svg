@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="222" viewBox="0 0 1120 222" role="img" aria-label="Eventually.">
+  <title>Eventually.</title>
+  <style>
+    @keyframes blink { 0%,42%,100% { opacity:1 } 52%,90% { opacity:0 } }
+    @media (prefers-reduced-motion:no-preference) { .cursor { animation:blink 1.8s linear infinite } }
+    @media (max-width:540px) { .line { transform:scale(1.35) } }
+  </style>
+  <rect width="1120" height="222" rx="12" fill="#000"/>
+  <g transform="translate(1070 174)" fill="#e7e7e7">
+  <g class="line">
+    <path transform="translate(-220.0 0) scale(.03)" d="M86 0V-700H523V-624H170V-391H493V-315H170V-76H523V0Z"/>
+    <path transform="translate(-202.0 0) scale(.03)" d="M251 0 33 -496H129L300 -92L472 -496H567L348 0Z"/>
+    <path transform="translate(-184.0 0) scale(.03)" d="M305 12Q235 12 182 -20Q128 -53 97 -112Q66 -170 66 -248Q66 -326 96 -384Q127 -443 181 -476Q235 -508 307 -508Q379 -508 430 -476Q481 -443 508 -390Q535 -337 535 -276Q535 -265 534 -254Q534 -243 534 -229H149Q152 -174 174 -138Q197 -101 232 -83Q266 -65 305 -65Q360 -65 391 -88Q422 -111 438 -152H521Q504 -83 450 -36Q396 12 305 12ZM305 -433Q247 -433 204 -398Q160 -363 150 -300H452Q448 -362 408 -398Q367 -433 305 -433Z"/>
+    <path transform="translate(-166.0 0) scale(.03)" d="M88 0V-496H158L167 -421H172Q192 -457 235 -482Q278 -508 334 -508Q425 -508 470 -454Q516 -400 516 -298V0H432V-288Q432 -354 403 -392Q374 -429 313 -429Q254 -429 213 -388Q172 -348 172 -272V0Z"/>
+    <path transform="translate(-148.0 0) scale(.03)" d="M352 0Q284 0 245 -33Q206 -66 206 -152V-424H80V-496H155Q206 -496 214 -546L228 -623H290V-496H488V-424H290V-152Q290 -110 310 -93Q329 -76 377 -76H488V0Z"/>
+    <path transform="translate(-130.0 0) scale(.03)" d="M265 12Q175 12 129 -42Q83 -96 83 -198V-496H167V-208Q167 -142 196 -104Q226 -67 286 -67Q346 -67 387 -108Q428 -148 428 -224V-496H512V0H442L433 -75H428Q408 -39 365 -14Q322 12 265 12Z"/>
+    <path transform="translate(-112.0 0) scale(.03)" d="M258 12Q199 12 160 -9Q121 -30 102 -64Q83 -99 83 -140Q83 -216 138 -256Q194 -295 287 -295H423V-305Q423 -435 304 -435Q256 -435 224 -414Q191 -393 182 -348H96Q101 -398 130 -434Q158 -470 203 -489Q248 -508 304 -508Q410 -508 458 -452Q507 -397 507 -305V0H435L428 -77H421Q399 -41 362 -14Q326 12 258 12ZM273 -62Q321 -62 354 -85Q388 -108 406 -146Q423 -184 423 -229H294Q226 -229 198 -206Q171 -183 171 -145Q171 -106 197 -84Q223 -62 273 -62Z"/>
+    <path transform="translate(-94.0 0) scale(.03)" d="M75 0V-72H244V-623Q244 -648 219 -648H93V-720H239Q282 -720 305 -697Q328 -674 328 -631V-72H497V0Z"/>
+    <path transform="translate(-76.0 0) scale(.03)" d="M75 0V-72H244V-623Q244 -648 219 -648H93V-720H239Q282 -720 305 -697Q328 -674 328 -631V-72H497V0Z"/>
+    <path transform="translate(-58.0 0) scale(.03)" d="M149 220 271 -48H242L46 -496H137L300 -112L472 -496H560L237 220Z"/>
+    <path transform="translate(-40.0 0) scale(.03)" d="M300 2Q269 2 247 -19Q225 -40 225 -71Q225 -101 247 -122Q269 -143 300 -143Q331 -143 353 -122Q375 -101 375 -71Q375 -40 353 -19Q331 2 300 2Z"/>
+    <rect class="cursor" x="-13" y="-22" width="13" height="25" fill="#eee"/>
+  </g>
+  </g>
+</svg>
